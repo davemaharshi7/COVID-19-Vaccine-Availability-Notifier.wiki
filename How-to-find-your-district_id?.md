@@ -1,5 +1,3 @@
-## How to find your `district_id`?
-
 - To subscribe to email notifications for vaccination slots for your district requires the following parameters:
 ```
 {
