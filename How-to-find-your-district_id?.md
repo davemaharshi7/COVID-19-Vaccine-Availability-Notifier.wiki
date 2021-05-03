@@ -10,7 +10,7 @@
 
 ## Still facing issue find `district_id`? I will make it easy⚡
 
-- Attaching district.json file, just find the district name and its attached `district_id` and you are good to go😁
+- Attaching [district.json](https://github.com/davemaharshi7/COVID-19-Vaccine-Availability-Notifier/blob/main/districts.json) file, just find the district name and its attached `district_id` and you are good to go😁
 
 ### Reference
 
